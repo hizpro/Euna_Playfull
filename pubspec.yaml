@@ -17,6 +17,7 @@ dependencies:
 
   # Networking
   dio: ^5.5.0+1
+  http: ^1.2.0
   connectivity_plus: ^6.0.3
 
   # Local database & storage
@@ -29,7 +30,7 @@ dependencies:
 
   # Media
   video_player: ^2.9.1
-  youtube_player_flutter: ^9.1.1
+  youtube_player_flutter: ^11.0.0
   just_audio: ^0.9.39
 
   # Background work
@@ -50,8 +51,6 @@ dependencies:
   percent_indicator: ^4.2.3
   google_fonts: ^6.2.1
 
-  # Crypto utilities for SHA verification already covered by crypto.
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -63,26 +62,33 @@ dev_dependencies:
   riverpod_generator: ^2.4.0
   custom_lint: ^0.6.4
   riverpod_lint: ^2.3.10
+  flutter_launcher_icons: ^0.14.1
 
 flutter:
   uses-material-design: true
   assets:
+    - assets/icon/
     - assets/images/
     - assets/characters/
     - assets/audio/
     - assets/animations/
     - assets/fonts/
-  # NOTE: The Nunito font is loaded at runtime via the `google_fonts` package,
-  # so no font files need to be present in assets/fonts/. If you prefer to ship
-  # the font offline, drop Nunito-Regular.ttf / Nunito-Bold.ttf /
-  # Nunito-Italic.ttf into assets/fonts/ and uncomment the `fonts:` block below:
-  #
-  # fonts:
-  #   - family: Nunito
-  #     fonts:
-  #       - asset: assets/fonts/Nunito-Regular.ttf
-  #       - asset: assets/fonts/Nunito-Bold.ttf
-  #         weight: 700
-  #       - asset: assets/fonts/Nunito-Italic.ttf
-  #         style: italic
 
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png"
+  adaptive_icon_background: "#FFF8E1"
+  adaptive_icon_foreground: "assets/icon/app_icon.png"
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+  windows:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
+    icon_size: 48
+  macos:
+    generate: true
+    image_path: "assets/icon/app_icon.png"
