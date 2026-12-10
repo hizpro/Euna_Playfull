@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Sky-blue circle (EUNA's sky) -->
+    <path
+        android:fillColor="#7EC8E3"
+        android:pathData="M54,30 m-22,0 a22,22 0 1,0 44,0 a22,22 0 1,0 -44,0 z" />
+    <!-- Sunny yellow star (Kiku's glow) -->
+    <path
+        android:fillColor="#FFD56B"
+        android:pathData="M54,54 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0 z" />
+    <!-- Coral dot (EUNA's cheek) -->
+    <path
+        android:fillColor="#FF8B7E"
+        android:pathData="M44,46 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 z" />
+    <path
+        android:fillColor="#FF8B7E"
+        android:pathData="M64,46 m-3,0 a3,3 0 1,0 6,0 a3,3 0 1,0 -6,0 z" />
+</vector>

@@ -1,0 +1,42 @@
+# Build artifacts
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Generated code
+*.g.dart
+*.freezed.dart
+lib/generated/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Android
+android/.gradle/
+android/captures/
+android/local.properties
+android/keystore/
+android/key.properties
+android/app/release/
+*.jks
+*.keystore
+
+# iOS (not used but ignored for cleanliness)
+ios/Pods/
+ios/.symlinks/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
